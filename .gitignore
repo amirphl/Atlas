@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+docs/github/data/categorize.lock
+docs/github/data/pending-batch.json
