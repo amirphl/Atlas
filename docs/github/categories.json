@@ -1,0 +1,689 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "path": "ai",
+      "title": "AI",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "ai/agentic-coding",
+      "title": "Agentic Coding",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/books",
+      "title": "AI Books",
+      "parent": "ai",
+      "description": ""
+    },
+    {
+      "path": "ai/courses",
+      "title": "AI Courses",
+      "parent": "ai",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize",
+      "title": "AI & Machine Learning",
+      "parent": "ai",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/code-assistant",
+      "title": "Code Assistants",
+      "parent": "ai/agentic-coding",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/gan",
+      "title": "Generative Adversarial Networks",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/llm",
+      "title": "Large Language Models",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/multimodal",
+      "title": "Multimodal",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/nlp",
+      "title": "Natural Language Processing",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/recommendation-systems",
+      "title": "Recommendation Systems",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/reinforcement-learning",
+      "title": "Reinforcement Learning",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/speech",
+      "title": "Speech & Audio",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/time-series",
+      "title": "Time Series",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/transformers",
+      "title": "Transformers",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/github-todo-organize/vision",
+      "title": "Computer Vision",
+      "parent": "ai/github-todo-organize",
+      "description": ""
+    },
+    {
+      "path": "ai/kaggle",
+      "title": "Kaggle & Competitions",
+      "parent": "ai",
+      "description": ""
+    },
+    {
+      "path": "ai/tools",
+      "title": "AI Tooling",
+      "parent": "ai",
+      "description": ""
+    },
+    {
+      "path": "algorithms-and-competitive-programming",
+      "title": "Algorithms & Competitive Programming",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "algorithms-and-competitive-programming/github",
+      "title": "Algorithms & Competitive Programming",
+      "parent": "algorithms-and-competitive-programming",
+      "description": ""
+    },
+    {
+      "path": "algorithms-and-competitive-programming/resources",
+      "title": "Algorithms Resources",
+      "parent": "algorithms-and-competitive-programming",
+      "description": ""
+    },
+    {
+      "path": "algorithms-and-competitive-programming/websites",
+      "title": "Algorithms Websites",
+      "parent": "algorithms-and-competitive-programming",
+      "description": ""
+    },
+    {
+      "path": "blockchain",
+      "title": "Blockchain",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "blockchain/dev",
+      "title": "Blockchain Development",
+      "parent": "blockchain",
+      "description": ""
+    },
+    {
+      "path": "blockchain/exchange",
+      "title": "Exchange",
+      "parent": "blockchain",
+      "description": ""
+    },
+    {
+      "path": "blockchain/exchange/open-source-projects",
+      "title": "Crypto Exchanges",
+      "parent": "blockchain/exchange",
+      "description": ""
+    },
+    {
+      "path": "blockchain/github",
+      "title": "Blockchain & Crypto",
+      "parent": "blockchain",
+      "description": ""
+    },
+    {
+      "path": "blockchain/github/finance-and-algo-trading",
+      "title": "Blockchain Finance & Trading",
+      "parent": "blockchain/github",
+      "description": ""
+    },
+    {
+      "path": "blockchain/metaverse",
+      "title": "Metaverse",
+      "parent": "blockchain",
+      "description": ""
+    },
+    {
+      "path": "blockchain/papers",
+      "title": "Blockchain Papers",
+      "parent": "blockchain",
+      "description": ""
+    },
+    {
+      "path": "business",
+      "title": "Business",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "business/marketing",
+      "title": "Marketing",
+      "parent": "business",
+      "description": ""
+    },
+    {
+      "path": "business/startup",
+      "title": "Startups",
+      "parent": "business",
+      "description": ""
+    },
+    {
+      "path": "career",
+      "title": "Career",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "career/interview",
+      "title": "Interview Preparation",
+      "parent": "career",
+      "description": ""
+    },
+    {
+      "path": "career/linkedin",
+      "title": "LinkedIn & Career",
+      "parent": "career",
+      "description": ""
+    },
+    {
+      "path": "data",
+      "title": "Data",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "data/arrow",
+      "title": "Arrow & DataFusion",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/clickhouse",
+      "title": "ClickHouse",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/cockroachdb",
+      "title": "CockroachDB",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/elastic-search",
+      "title": "Elasticsearch",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/flink",
+      "title": "Apache Flink",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/kafka",
+      "title": "Kafka Event Streaming",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/misc",
+      "title": "Data Infrastructure (Other)",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/mongodb",
+      "title": "MongoDB",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/nebula",
+      "title": "NebulaGraph",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/postgres",
+      "title": "PostgreSQL",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/questdb",
+      "title": "QuestDB",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/redis",
+      "title": "Redis",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/scylladb",
+      "title": "ScyllaDB",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/spark",
+      "title": "Apache Spark",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/supabase",
+      "title": "Supabase",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/tidb",
+      "title": "TiDB",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "data/typesense",
+      "title": "Typesense",
+      "parent": "data",
+      "description": ""
+    },
+    {
+      "path": "engineering-practice",
+      "title": "Engineering Practice",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "engineering-practice/agile",
+      "title": "Agile",
+      "parent": "engineering-practice",
+      "description": ""
+    },
+    {
+      "path": "engineering-practice/cloud",
+      "title": "Cloud",
+      "parent": "engineering-practice",
+      "description": ""
+    },
+    {
+      "path": "engineering-practice/devops",
+      "title": "DevOps & Infrastructure",
+      "parent": "engineering-practice",
+      "description": ""
+    },
+    {
+      "path": "engineering-practice/linux",
+      "title": "Linux",
+      "parent": "engineering-practice",
+      "description": ""
+    },
+    {
+      "path": "engineering-practice/regex",
+      "title": "Regular Expressions",
+      "parent": "engineering-practice",
+      "description": ""
+    },
+    {
+      "path": "engineering-practice/serialization",
+      "title": "Serialization",
+      "parent": "engineering-practice",
+      "description": ""
+    },
+    {
+      "path": "engineering-practice/software-engineering-productivity",
+      "title": "Software Engineering Productivity",
+      "parent": "engineering-practice",
+      "description": ""
+    },
+    {
+      "path": "engineering-practice/testing",
+      "title": "Testing",
+      "parent": "engineering-practice",
+      "description": ""
+    },
+    {
+      "path": "engineering-practice/vim",
+      "title": "Vim & Neovim",
+      "parent": "engineering-practice",
+      "description": ""
+    },
+    {
+      "path": "finance",
+      "title": "Finance",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "finance/algorithmic-trading",
+      "title": "Algorithmic Trading",
+      "parent": "finance/quant-finance",
+      "description": ""
+    },
+    {
+      "path": "finance/option-pricing",
+      "title": "Option Pricing & Derivatives",
+      "parent": "finance/quant-finance",
+      "description": ""
+    },
+    {
+      "path": "finance/quant-finance",
+      "title": "Quantitative Finance",
+      "parent": "finance",
+      "description": ""
+    },
+    {
+      "path": "github-collections",
+      "title": "GitHub Collections",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "github-collections/awesome",
+      "title": "Awesome Lists",
+      "parent": "github-collections",
+      "description": ""
+    },
+    {
+      "path": "github-collections/best-practices",
+      "title": "Best Practices",
+      "parent": "github-collections",
+      "description": ""
+    },
+    {
+      "path": "github-collections/cheatsheets",
+      "title": "Cheatsheets",
+      "parent": "github-collections",
+      "description": ""
+    },
+    {
+      "path": "github-collections/checklists",
+      "title": "Checklists",
+      "parent": "github-collections",
+      "description": ""
+    },
+    {
+      "path": "github-collections/repositories",
+      "title": "Uncategorized",
+      "parent": "github-collections",
+      "description": ""
+    },
+    {
+      "path": "github-collections/tutorials",
+      "title": "Tutorials",
+      "parent": "github-collections",
+      "description": ""
+    },
+    {
+      "path": "languages",
+      "title": "Languages",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "languages/c",
+      "title": "C",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/cpp",
+      "title": "C++",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/csharp",
+      "title": "C# & .NET",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/dart",
+      "title": "Dart",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/erlang-elixir",
+      "title": "Erlang & Elixir",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/golang",
+      "title": "Go",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/java-scala",
+      "title": "Java & Scala",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/javascript",
+      "title": "JavaScript",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/kotlin",
+      "title": "Kotlin",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/other",
+      "title": "Other Languages",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/php",
+      "title": "PHP",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/python",
+      "title": "Python",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/ruby",
+      "title": "Ruby",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/rust",
+      "title": "Rust",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/swift",
+      "title": "Swift",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "languages/typescript",
+      "title": "TypeScript",
+      "parent": "languages",
+      "description": ""
+    },
+    {
+      "path": "learning-library",
+      "title": "Learning Library",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "learning-library/books",
+      "title": "Books",
+      "parent": "learning-library",
+      "description": ""
+    },
+    {
+      "path": "learning-library/computer-science",
+      "title": "Computer Science Curricula",
+      "parent": "learning-library",
+      "description": ""
+    },
+    {
+      "path": "learning-library/tech-blogs",
+      "title": "Tech Blogs",
+      "parent": "learning-library",
+      "description": ""
+    },
+    {
+      "path": "people",
+      "title": "People",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "people/famous-cs-scientists-and-engineers",
+      "title": "Famous CS Scientists & Engineers",
+      "parent": "people",
+      "description": ""
+    },
+    {
+      "path": "productivity",
+      "title": "Productivity",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "research",
+      "title": "Research",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "security",
+      "title": "Security",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "security/courses",
+      "title": "Security Courses",
+      "parent": "security",
+      "description": ""
+    },
+    {
+      "path": "security/github",
+      "title": "Security",
+      "parent": "security",
+      "description": ""
+    },
+    {
+      "path": "security/misc",
+      "title": "Security (Other)",
+      "parent": "security",
+      "description": ""
+    },
+    {
+      "path": "software-architecture",
+      "title": "Software Architecture",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "software-architecture/concepts",
+      "title": "Architecture Concepts",
+      "parent": "software-architecture",
+      "description": ""
+    },
+    {
+      "path": "software-architecture/github",
+      "title": "System Design & Architecture",
+      "parent": "software-architecture",
+      "description": ""
+    },
+    {
+      "path": "software-architecture/machine-learning-system-design",
+      "title": "ML System Design",
+      "parent": "software-architecture",
+      "description": ""
+    },
+    {
+      "path": "web-and-runtime",
+      "title": "Web & Runtime",
+      "parent": null,
+      "description": ""
+    },
+    {
+      "path": "web-and-runtime/django",
+      "title": "Django",
+      "parent": "web-and-runtime",
+      "description": ""
+    },
+    {
+      "path": "web-and-runtime/front-end",
+      "title": "Front-End",
+      "parent": "web-and-runtime",
+      "description": ""
+    },
+    {
+      "path": "web-and-runtime/http",
+      "title": "HTTP & Protocols",
+      "parent": "web-and-runtime",
+      "description": ""
+    },
+    {
+      "path": "web-and-runtime/react",
+      "title": "React",
+      "parent": "web-and-runtime",
+      "description": ""
+    },
+    {
+      "path": "web-and-runtime/wasm",
+      "title": "WebAssembly",
+      "parent": "web-and-runtime",
+      "description": ""
+    }
+  ]
+}
