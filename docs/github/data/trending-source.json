@@ -1,0 +1,123 @@
+{
+  "source": "https://github.com/larsbijl/trending_archive",
+  "commit": "24e58c34248b61dd056a216807f4e0e18492fd60",
+  "fallback_source": "https://github.com/antonkomarev/github-trending-archive",
+  "fallback_commit": "9a4fb029eb3b02c8cadeef3d05a3a0872a515399",
+  "fallback_rows": 2576,
+  "window": {
+    "start": "2021-12-12",
+    "end": "2026-12-11"
+  },
+  "languages": [
+    "python",
+    "go",
+    "rust",
+    "cpp"
+  ],
+  "rows": 161377,
+  "unique_repositories": 12150,
+  "entries_by_language": {
+    "cpp": 41767,
+    "go": 41956,
+    "python": 36652,
+    "rust": 41002
+  },
+  "missing": [
+    {
+      "date": "2022-08-19",
+      "language": "cpp"
+    },
+    {
+      "date": "2022-12-03",
+      "language": "cpp"
+    },
+    {
+      "date": "2022-12-04",
+      "language": "cpp"
+    },
+    {
+      "date": "2022-12-05",
+      "language": "cpp"
+    },
+    {
+      "date": "2022-12-06",
+      "language": "cpp"
+    },
+    {
+      "date": "2022-12-07",
+      "language": "cpp"
+    },
+    {
+      "date": "2022-12-08",
+      "language": "cpp"
+    },
+    {
+      "date": "2022-12-09",
+      "language": "cpp"
+    },
+    {
+      "date": "2022-12-10",
+      "language": "cpp"
+    },
+    {
+      "date": "2023-04-14",
+      "language": "cpp"
+    },
+    {
+      "date": "2023-04-15",
+      "language": "python"
+    },
+    {
+      "date": "2023-04-15",
+      "language": "go"
+    },
+    {
+      "date": "2023-04-15",
+      "language": "rust"
+    },
+    {
+      "date": "2023-04-15",
+      "language": "cpp"
+    },
+    {
+      "date": "2023-04-16",
+      "language": "python"
+    },
+    {
+      "date": "2023-04-16",
+      "language": "go"
+    },
+    {
+      "date": "2023-04-16",
+      "language": "rust"
+    },
+    {
+      "date": "2023-04-16",
+      "language": "cpp"
+    },
+    {
+      "date": "2023-04-17",
+      "language": "python"
+    },
+    {
+      "date": "2023-04-17",
+      "language": "go"
+    },
+    {
+      "date": "2023-04-17",
+      "language": "rust"
+    },
+    {
+      "date": "2023-04-17",
+      "language": "cpp"
+    },
+    {
+      "date": "2023-05-17",
+      "language": "cpp"
+    },
+    {
+      "date": "2023-06-19",
+      "language": "cpp"
+    }
+  ]
+}
