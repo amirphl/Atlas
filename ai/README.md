@@ -15,5 +15,6 @@
 - [tools](tools/README.md)
 - [misc](misc/README.md)
 - [keywords](keywords/README.md)
+- [repositories (1933)](repositories/README.md)
 
 <!-- navigation:end -->
