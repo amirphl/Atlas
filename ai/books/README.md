@@ -23,3 +23,10 @@
 - elements of statistical learning
 <!-- source-item:36ae5ecb7fa63ad047de4ffd36c9437deb43e771378086655be92257ddd6e259 -->
 - linear algebra hoffman
+
+<!-- navigation:start -->
+## Browse
+
+- [repositories (0)](repositories/README.md)
+
+<!-- navigation:end -->
