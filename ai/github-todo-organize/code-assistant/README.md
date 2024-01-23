@@ -9,6 +9,7 @@
 ## Browse
 
 - [github copilot](github-copilot/README.md)
+- [repositories (34)](repositories/README.md)
 
 <!-- navigation:end -->
 
