@@ -28,6 +28,8 @@
 - [cheatsheets](cheatsheets/README.md)
 - [tutorials](tutorials/README.md)
 - [checklists](checklists/README.md)
+- [repositories (1932)](repositories/README.md)
+- [Agentic Coding](../agentic-coding/README.md)
 
 <!-- navigation:end -->
 
