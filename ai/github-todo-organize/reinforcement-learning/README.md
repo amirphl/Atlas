@@ -5,6 +5,13 @@
 <!-- source-item:895aa0173cf9c8f850fd057e5e93cfe3d2df206280fa0e7b8d01328e4b2dba86 -->
 - reinforcement learning
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (19)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:79a797b416dd248ef58c467d074c3e7c0713fe79bd63da6d582df154a3a9c202 -->
