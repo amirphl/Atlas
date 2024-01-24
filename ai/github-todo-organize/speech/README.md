@@ -9,6 +9,7 @@
 ## Browse
 
 - [[Whisper - High-performance GPGPU inference of OpenAI's Whisper automatic speech recognition (ASR) model](https://github.com/Const-me/Whisper)](resources/README.md)
+- [repositories (66)](repositories/README.md)
 
 <!-- navigation:end -->
 
