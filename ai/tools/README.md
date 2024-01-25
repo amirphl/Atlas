@@ -9,6 +9,7 @@
 ## Browse
 
 - [http://perplexity.ai/](resources/README.md)
+- [repositories (2)](repositories/README.md)
 
 <!-- navigation:end -->
 
