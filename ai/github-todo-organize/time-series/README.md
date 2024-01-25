@@ -5,6 +5,13 @@
 <!-- source-item:f065c38a6ba29d9f35ea7c84403c3a580ce65fadf796b10091a668f17fd85162 -->
 - time series
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (13)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:33740e1e15d067907c6149960beb4e851ca4c9eeb4a541a26d884e1727f9ab23 -->
