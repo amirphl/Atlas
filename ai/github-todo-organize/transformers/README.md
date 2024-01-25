@@ -5,6 +5,13 @@
 <!-- source-item:eb23862acfa451f740365463da86f5767fbc2234e62b71b2c079d091ded13a90 -->
 - transformers
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (11)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:d91bb21543ffac43bad69264a20ea7d83ee3a5502f914b160ba40073fd7ef813 -->
