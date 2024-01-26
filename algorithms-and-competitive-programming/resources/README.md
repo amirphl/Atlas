@@ -10,6 +10,7 @@
 
 - [[MIT course on YouTube](https://www.youtube.com/watch?v=HtSuA80QTyo&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb)](resources/README.md)
 - [https://quera.org/problemset](resources-2/README.md)
+- [repositories (0)](repositories/README.md)
 
 <!-- navigation:end -->
 
