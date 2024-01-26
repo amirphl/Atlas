@@ -5,6 +5,13 @@
 <!-- source-item:acb3b55d77010bde2aaef1a1fa66b059daad871a2c463ac7b5d790e5c7ed5c66 -->
 - dev
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (12)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:a6503a677710203bae81687b2fe3798617e349e056720ff504cbb92e8e4e9ad6 -->
