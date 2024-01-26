@@ -15,5 +15,6 @@
 - [dev](dev/README.md)
 - [github](github/README.md)
 - [misc](misc/README.md)
+- [repositories (271)](repositories/README.md)
 
 <!-- navigation:end -->
