@@ -14,5 +14,6 @@
 - [competitors](competitors/README.md)
 - [open source projects](open-source-projects/README.md)
 - [xerexchain](xerexchain/README.md)
+- [repositories (15)](repositories/README.md)
 
 <!-- navigation:end -->
