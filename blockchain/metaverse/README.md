@@ -5,6 +5,13 @@
 <!-- source-item:198f609ae20248f6fe0443bb408d1787c3f787d139dfed321cdf5fd9fd121979 -->
 - metaverse
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (0)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:a0d82be81e11a1719c19f3f277816525d0812cd350151c79b4428a5f98e86b46 -->
