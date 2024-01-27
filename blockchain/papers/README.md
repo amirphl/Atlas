@@ -11,6 +11,7 @@
 - [conferences](conferences/README.md)
 - [algo trading conferences](algo-trading-conferences/README.md)
 - [journals](journals/README.md)
+- [repositories (3)](repositories/README.md)
 
 <!-- navigation:end -->
 
