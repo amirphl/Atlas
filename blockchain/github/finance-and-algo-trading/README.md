@@ -21,3 +21,10 @@
 - [Firefly III: a personal finances manager](https://github.com/firefly-iii/firefly-iii)
 <!-- source-item:05d4d1e3425aec853b2d2c985044ffcbe70de16255ab3eacf94c89ce57f04eff -->
 - [maybe - Personal finance and wealth management app](https://github.com/maybe-finance/maybe)
+
+<!-- navigation:start -->
+## Browse
+
+- [repositories (0)](repositories/README.md)
+
+<!-- navigation:end -->
