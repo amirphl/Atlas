@@ -5,6 +5,13 @@
 <!-- source-item:b61e60f94721cabbccf3f88846bd2f5d379aea7829d327a0d1c6907f9edc0bae -->
 - open source projects
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (15)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:ec2b2a8d11e46e190033e9e2005da8b179aca1fc245a02a1effa4c6444a80e13 -->
