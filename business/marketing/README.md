@@ -7,5 +7,6 @@
 
 - [books](books/README.md)
 - [github](github/README.md)
+- [repositories (4)](repositories/README.md)
 
 <!-- navigation:end -->
