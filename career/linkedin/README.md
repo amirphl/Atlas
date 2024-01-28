@@ -9,6 +9,7 @@
 - [youtube](youtube/README.md)
 - [assessments](assessments/README.md)
 - [misc](misc/README.md)
+- [repositories (3)](repositories/README.md)
 
 <!-- navigation:end -->
 
