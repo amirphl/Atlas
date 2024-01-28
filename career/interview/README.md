@@ -8,6 +8,7 @@
 - [`interview questions` and `best practices` of:](interview-questions-and-best-practices-of/README.md)
 - [resources](resources/README.md)
 - [github](github/README.md)
+- [repositories (30)](repositories/README.md)
 
 <!-- navigation:end -->
 
