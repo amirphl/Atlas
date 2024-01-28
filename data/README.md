@@ -57,6 +57,7 @@
 - [conferences](conferences/README.md)
 - [DistSys Reading Group sessions](distsys-reading-group-sessions/README.md)
 - [misc](misc/README.md)
+- [repositories (339)](repositories/README.md)
 
 <!-- navigation:end -->
 
