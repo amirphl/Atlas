@@ -5,6 +5,13 @@
 <!-- source-item:c85d5329f733a6ef953e9aac7d130294548eaaeccbcf7ac884177d9917bb0f24 -->
 - flink
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (4)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:c2333b9eadf431763f103f7994afff7c95bb824c7ddbe8ad1811291d288fef92 -->
