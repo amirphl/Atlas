@@ -5,6 +5,13 @@
 <!-- source-item:419f05eb744b6d727bc77fac862a96b00796c74544943ecb1da808c8f641ad29 -->
 - kafka
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (14)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:324c7cb6ae1ec82e51c83d28d227ff5d1dc44d679b1e7bd6e4176e80f42d5f6c -->
