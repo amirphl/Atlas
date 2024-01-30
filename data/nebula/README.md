@@ -5,6 +5,13 @@
 <!-- source-item:712fa561efcdfe4e37ed002bbdbc1b6639c2418b87aa02e146ab5cf9730f05f6 -->
 - nebula
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (7)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:966e426e59ca7b82f297e4f511441a1acd83b49906312159cc25c1408d827c2c -->
