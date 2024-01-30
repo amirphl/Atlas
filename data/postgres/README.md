@@ -12,5 +12,6 @@
 - [books](books/README.md)
 - [github](github/README.md)
 - [misc](misc/README.md)
+- [repositories (148)](repositories/README.md)
 
 <!-- navigation:end -->
