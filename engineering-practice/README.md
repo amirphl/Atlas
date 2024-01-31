@@ -12,5 +12,7 @@
 - [Testing](testing/README.md)
 - [Video Conferencing Stack](video-conferencing-stack/README.md)
 - [Agile](agile/README.md)
+- [repositories (635)](repositories/README.md)
+- [Software Engineering Productivity](software-engineering-productivity/README.md)
 
 <!-- navigation:end -->
