@@ -5,6 +5,13 @@
 <!-- source-item:0afe81724329a12eee016ea59e6d855f2093c9e5d2d63af69328fd6fc8b6e333 -->
 - scylladb
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (1)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:804fb9ae80445affff6bd700362003df7e154dc2eaccefa4a1cb2f8157b447ac -->
