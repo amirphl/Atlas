@@ -5,6 +5,13 @@
 <!-- source-item:e4f75762b8887bbdae814d57000e784e4e1c6bbf0c3c1d96eb02c9503f2a8807 -->
 - spark
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (13)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:f852ed30e75b4e2e7f7476a15a20bf208725b0d75b140c49684f88ed67c87a5e -->
