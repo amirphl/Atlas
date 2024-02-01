@@ -8,6 +8,7 @@
 - [aws](aws/README.md)
 - [azure](azure/README.md)
 - [github](github/README.md)
+- [repositories (85)](repositories/README.md)
 
 <!-- navigation:end -->
 
