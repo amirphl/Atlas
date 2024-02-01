@@ -12,6 +12,7 @@
 - [nginx](nginx/README.md)
 - [terraform](terraform/README.md)
 - [github](github/README.md)
+- [repositories (272)](repositories/README.md)
 
 <!-- navigation:end -->
 
