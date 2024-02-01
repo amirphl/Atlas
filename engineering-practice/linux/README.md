@@ -9,5 +9,6 @@
 - [curl](curl/README.md)
 - [Misc](misc/README.md)
 - [github](github/README.md)
+- [repositories (215)](repositories/README.md)
 
 <!-- navigation:end -->
