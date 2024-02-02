@@ -6,6 +6,7 @@
 ## Browse
 
 - [github](github/README.md)
+- [repositories (39)](repositories/README.md)
 
 <!-- navigation:end -->
 
