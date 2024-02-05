@@ -23,6 +23,7 @@
 - [maven](maven/README.md)
 - [github](github/README.md)
 - [misc](misc/README.md)
+- [repositories (238)](repositories/README.md)
 
 <!-- navigation:end -->
 
