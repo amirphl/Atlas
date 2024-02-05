@@ -11,6 +11,7 @@
 - [editor](editor/README.md)
 - [lint](lint/README.md)
 - [misc](misc/README.md)
+- [repositories (1231)](repositories/README.md)
 
 <!-- navigation:end -->
 
