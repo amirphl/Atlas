@@ -7,6 +7,7 @@
 
 - [https://bun.sh/blog/bun-v1.0](resources/README.md)
 - [github](github/README.md)
+- [repositories (413)](repositories/README.md)
 
 <!-- navigation:end -->
 
