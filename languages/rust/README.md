@@ -8,5 +8,6 @@
 - [resources](resources/README.md)
 - [misc](misc/README.md)
 - [github](github/README.md)
+- [repositories (1076)](repositories/README.md)
 
 <!-- navigation:end -->
