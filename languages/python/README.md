@@ -8,6 +8,7 @@
 - [10000 libs, frameworks, books](10000-libs-frameworks-books/README.md)
 - [github](github/README.md)
 - [misc](misc/README.md)
+- [repositories (1380)](repositories/README.md)
 
 <!-- navigation:end -->
 
