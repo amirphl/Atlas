@@ -8,6 +8,7 @@
 - [Designing Data-Intensive Applications](designing-data-intensive-applications/README.md)
 - [Clean Code](clean-code/README.md)
 - [cracking the coding interview](cracking-the-coding-interview/README.md)
+- [repositories (78)](repositories/README.md)
 
 <!-- navigation:end -->
 
