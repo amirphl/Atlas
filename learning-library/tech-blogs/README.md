@@ -8,6 +8,7 @@
 - [source of articles](source-of-articles/README.md)
 - [engineering blogs](engineering-blogs/README.md)
 - [sahab academy - socan academy - arvan academy - arvan aparat channel - divar academy - divar tech blog - tech.cafebazaar.ir - engineering.snapp.ir - alibaba - alibaba aparat channel- sotoon - bazaar - balad - javaneh - digikala - digikala exp zone - system_group - hamrah avval academy](sahab-academy-socan-academy-arvan-academy-arvan-aparat-channel-divar-academy-divar-tech-blog-tech-cafebazaar-ir-engineering-snapp-ir-alibaba-alibaba-aparat-channel-sotoon-bazaar-balad-javaneh-digikala-digikala-exp-zone-system-group-hamrah-avval-academy/README.md)
+- [repositories (12)](repositories/README.md)
 
 <!-- navigation:end -->
 
