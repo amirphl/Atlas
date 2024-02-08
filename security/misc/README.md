@@ -41,3 +41,10 @@
 - https://www.microsoft.com/en-us/security/blog/2023/08/07/microsoft-ai-red-team-building-future-of-safer-ai/
 <!-- source-item:e71663301eca4bbccd7ca1d89979e192231d56a478f97b253ec5e0f7a1114740 -->
 - [OWASP Top 10 for Large Language Model Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+
+<!-- navigation:start -->
+## Browse
+
+- [repositories (0)](repositories/README.md)
+
+<!-- navigation:end -->
