@@ -13,6 +13,7 @@
 - [cheatsheets](cheatsheets/README.md)
 - [tutorials](tutorials/README.md)
 - [checklists](checklists/README.md)
+- [repositories (186)](repositories/README.md)
 
 <!-- navigation:end -->
 
