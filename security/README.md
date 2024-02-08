@@ -9,5 +9,6 @@
 - [github](github/README.md)
 - [twitter](twitter/README.md)
 - [misc](misc/README.md)
+- [repositories (186)](repositories/README.md)
 
 <!-- navigation:end -->
