@@ -5,6 +5,13 @@
 <!-- source-item:d6da32e1a979688b637866b25d809073d6bf6054c135842da20c39641a337b7a -->
 - machine learning system design
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (5)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:b29cce3b1e487aa09f69cf9a77c746d73caf8331a6148c498e6831edabf5359a -->
