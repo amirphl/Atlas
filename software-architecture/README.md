@@ -13,5 +13,6 @@
 - [practice](practice/README.md)
 - [keywords](keywords/README.md)
 - [misc](misc/README.md)
+- [repositories (216)](repositories/README.md)
 
 <!-- navigation:end -->
