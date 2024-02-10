@@ -2,6 +2,13 @@
 
 <!-- source-heading:4a478222f2884a3c620263dd885e5a7875fb8aae3e3fb51ebda0210c36b1860c -->
 
+<!-- navigation:start -->
+## Browse
+
+- [repositories (189)](repositories/README.md)
+
+<!-- navigation:end -->
+
 ## Resources
 
 <!-- source-item:702fbe25042e563ac86f0b495638661f23ff5c969fb4083523854402a77b42c8 -->
