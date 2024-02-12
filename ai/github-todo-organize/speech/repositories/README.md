@@ -1,0 +1,83 @@
+# Speech & Audio repositories
+
+> Each repository appears once per category. Parent categories include all repositories assigned to their subcategories.
+
+<!-- index:start -->
+## Contents
+
+- 66 unique repositories (66 assigned directly, 0 included from subcategories)
+- Sources: 30 starred, 36 trending only
+- [All entries](#all-repositories)
+
+<!-- index:end -->
+
+<!-- repos:start -->
+## All repositories
+
+- [coqui-ai/TTS](https://github.com/coqui-ai/TTS) — 🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production (Python · ★46k · starred 2023-09 · trending python #1 2023-09-17 · 50 days)
+- [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning (Python · ★44k · starred 2026-01 · trending python #1 2026-01-19 · 27 days)
+- [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice) — Instant voice cloning by MIT and MyShell. Audio foundation model. (Python · ★38k · starred 2024-01 · trending python #1 2024-01-03 · 34 days)
+- [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) — SOTA Open Source TTS (Python · ★34k · starred 2024-12 · trending python #1 2024-09-12 · 46 days)
+- [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) — Generate audiobooks from e-books, 50+ TTS engines with voice cloning and 1696 languages! (Python · ★21k · starred 2025-01 · trending python #1 2024-12-30 · 32 days)
+- [audacity/audacity](https://github.com/audacity/audacity) — Audio Editor (C++ · ★19k · starred 2026-06 · trending cpp #1 2025-10-04 · 15 days)
+- [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) — Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support… (C++ · ★16k · starred 2025-02 · trending cpp #1 2024-06-08 · 144 days)
+- [Const-me/Whisper](https://github.com/Const-me/Whisper) — High-performance GPGPU inference of OpenAI's Whisper automatic speech recognition (ASR) model (C++ · ★11k · starred 2023-11 · trending cpp #1 2023-06-12 · 19 days)
+- [open-mmlab/Amphion](https://github.com/open-mmlab/Amphion) — Amphion (/æmˈfaɪən/) is a toolkit for Audio, Music, and Speech Generation. Its purpose is to support reproducible research and help junior researchers and engineers get started in… (Python · ★10k · starred 2023-12 · trending python #1 2024-10-28 · 15 days)
+- [Plachtaa/VALL-E-X](https://github.com/Plachtaa/VALL-E-X) — An open source implementation of Microsoft's VALL-E X zero-shot TTS model. Demo is available in https://plachtaa.github.io/vallex/ (Python · ★7.9k · starred 2023-08 · trending python #1 2023-08-29 · 7 days)
+- [openai/whisper](https://github.com/openai/whisper) — Robust Speech Recognition via Large-Scale Weak Supervision (Python · ★114k · starred 2023-08 · trending python #2 2023-11-09 · 70 days)
+- [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) — Port of OpenAI's Whisper model in C/C++ (C++ · ★56k · starred 2026-06 · trending cpp #2 2026-07-05 · 47 days)
+- [jianchang512/pyvideotrans](https://github.com/jianchang512/pyvideotrans) — Translate the video from one language to another and embed dubbing & subtitles. (Python · ★20k · starred 2023-11 · trending python #2 2023-11-04 · 20 days)
+- [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine) — Very low latency speech to text, intent recognition, and text to speech, for building voice agents and interfaces (C++ · ★12k · starred 2026-02 · trending cpp #2 2026-07-20 · 7 days)
+- [m-bain/whisperX](https://github.com/m-bain/whisperX) — WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization) (Python · ★26k · starred 2023-10 · trending python #3 2024-09-05 · 21 days)
+- [rhasspy/piper](https://github.com/rhasspy/piper) — A fast, local neural text to speech system (C++ · ★11k · starred 2024-01 · trending cpp #3 2025-06-09 · 57 days)
+- [OpenMOSS/MOSS-TTS](https://github.com/OpenMOSS/MOSS-TTS) — An open-source model family for long-form speech, dialogue synthesis, voice design, sound effects, and real-time streaming TTS (Python · ★4.4k · starred 2026-05 · trending python #4 2026-05-28 · 3 days)
+- [espnet/espnet](https://github.com/espnet/espnet) — End-to-End Speech Processing Toolkit (Python · ★10k · starred 2023-10 · trending python #7 2023-10-20 · 11 days)
+- [NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech) — A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and… (Python · ★19k · starred 2026-10 · trending python #8 2026-10-30 · 5 days)
+- [RustAudio/cpal](https://github.com/RustAudio/cpal) — Low-level cross-platform audio I/O library in Rust (Rust · ★4.0k · starred 2020-08 · trending rust #9 2026-06-10 · 3 days)
+- [kyleneideck/BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic) — Background Music, a macOS audio utility: automatically pause your music, set individual apps' volumes and record system audio. (C++ · ★19k · starred 2020-11 · trending cpp #12 2023-03-06)
+- [google/oboe](https://github.com/google/oboe) — Oboe is a C++ library that makes it easy to build high-performance audio apps on Android. (C++ · ★4.1k · starred 2020-10 · trending cpp #15 2022-02-03 · 6 days)
+- [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) — 1 min voice data can also be used to train a good TTS model! (few shot voice cloning) (Python · ★64k · starred 2025-04)
+- [goldfire/howler.js](https://github.com/goldfire/howler.js) — Javascript audio library for the modern web. (JavaScript · ★25k · starred 2020-08)
+- [mozilla/TTS](https://github.com/mozilla/TTS) — :robot: :speech_balloon: Deep learning for Text to Speech (Discussion forum: https://discourse.mozilla.org/c/tts) (Jupyter Notebook · ★10k · starred 2019-06)
+- [Neywa-Labs/mlx-audio](https://github.com/Neywa-Labs/mlx-audio) — A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon. (Python · ★8.4k · starred 2025-05)
+- [kripken/speak.js](https://github.com/kripken/speak.js) — Text-to-Speech in JavaScript using eSpeak (C++ · ★1.3k · starred 2026-04)
+- [r9y9/pysptk](https://github.com/r9y9/pysptk) — A python wrapper for Speech Signal Processing Toolkit (SPTK). (Python · ★449 · starred 2020-08)
+- [DylanMeeus/GoAudio](https://github.com/DylanMeeus/GoAudio) — Go tools for audio processing & creation 🎶 (Go · ★442 · starred 2020-08)
+- [r9y9/nnmnkwii](https://github.com/r9y9/nnmnkwii) — Library to build speech synthesis systems designed for easy and fast prototyping. (Python · ★398 · starred 2020-08)
+- [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) — An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized… (C++ · trending cpp #1 2026-09-11 · 8 days)
+- [AIGC-Audio/AudioGPT](https://github.com/AIGC-Audio/AudioGPT) — AudioGPT: Understanding and Generating Speech, Music, Sound, and Talking Head (Python · trending python #1 2023-04-30 · 7 days)
+- [Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) — A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon. (Python · trending python #1 2026-01-25 · 15 days)
+- [denizsafak/abogen](https://github.com/denizsafak/abogen) — Generate audiobooks from EPUBs, PDFs and text with synchronized captions. (Python · trending python #1 2025-08-12 · 6 days)
+- [jianchang512/ChatTTS-ui](https://github.com/jianchang512/ChatTTS-ui) — 一个简单的本地网页界面，直接使用ChatTTS将文字合成为语音，同时支持对外提供API接口。 (Python · trending python #1 2024-06-01 · 4 days)
+- [m1guelpf/yt-whisper](https://github.com/m1guelpf/yt-whisper) — Using OpenAI's Whisper to automatically generate YouTube subtitles (Python · trending python #1 2022-09-27 · 4 days)
+- [myshell-ai/MeloTTS](https://github.com/myshell-ai/MeloTTS) — High-quality multi-lingual text-to-speech library by MyShell.ai. Support English, Spanish, French, Chinese, Japanese and Korean. (Python · trending python #1 2024-03-09 · 14 days)
+- [PaddlePaddle/PaddleHub](https://github.com/PaddlePaddle/PaddleHub) — Awesome pre-trained models toolkit based on PaddlePaddle. (400+ models including Image, Text, Audio, Video and Cross-Modal with Easy Inference & Serving) (Python · trending python #1 2022-09-15 · 13 days)
+- [PaddlePaddle/PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) — Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End… (Python · trending cpp #1 2022-05-26, python #3 2022-10-20 · 27 days)
+- [QuentinFuxa/WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) — Simultaneous speech-to-text model (Python · trending python #1 2025-08-27 · 10 days)
+- [RVC-Boss/GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) — 1 min voice data can also be used to train a good TTS model! (few shot voice cloning) (Python · trending python #1 2024-01-19 · 47 days)
+- [santinic/audiblez](https://github.com/santinic/audiblez) — Generate audiobooks from e-books (Python · trending python #1 2025-08-28 · 7 days)
+- [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) — Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper. (Python · trending python #2 2026-01-13 · 21 days)
+- [abus-aikorea/voice-pro](https://github.com/abus-aikorea/voice-pro) — Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube… (Python · trending python #3 2026-08-01 · 4 days)
+- [ggerganov/whisper.cpp](https://github.com/ggerganov/whisper.cpp) — Port of OpenAI's Whisper model in C/C++ (C++ · trending cpp #3 2025-02-03 · 24 days)
+- [NATSpeech/NATSpeech](https://github.com/NATSpeech/NATSpeech) — A Non-Autoregressive Text-to-Speech (NAR-TTS) framework, including official PyTorch implementation of PortaSpeech (NeurIPS 2021) and DiffSpeech (AAAI 2022) (Python · trending python #3 2022-02-18 · 2 days)
+- [FunAudioLLM/CosyVoice](https://github.com/FunAudioLLM/CosyVoice) — Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. (Python · trending python #5 2025-12-18 · 8 days)
+- [jianchang512/clone-voice](https://github.com/jianchang512/clone-voice) — A sound cloning tool with a web interface, using your voice or any sound to record audio / 一个带web界面的声音克隆工具，使用你的音色或任意声音来录制音频 (Python · trending python #6 2023-12-22 · 12 days)
+- [kyutai-labs/moshi](https://github.com/kyutai-labs/moshi) — Moshi is a speech-text foundation model and full-duplex spoken dialogue framework. It uses Mimi, a state-of-the-art streaming neural audio codec. (Python · trending python #6 2025-01-26 · 9 days)
+- [pdeljanov/Symphonia](https://github.com/pdeljanov/Symphonia) — Pure Rust multimedia format demuxing, tag reading, and audio decoding library (Rust · trending rust #6 2023-01-26 · 3 days)
+- [royshil/obs-localvocal](https://github.com/royshil/obs-localvocal) — OBS plugin for local speech recognition and captioning using AI (C++ · trending cpp #7 2025-12-05)
+- [SWivid/F5-TTS](https://github.com/SWivid/F5-TTS) — Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching" (Python · trending python #7 2025-03-17 · 2 days)
+- [KoljaB/RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) — 👄⚡ Converts text to speech in realtime by identifying sentence fragments for immediate auditory feedback. Ideal for applications requiring instant audio responses. (Python · trending python #8 2023-11-22 · 2 days)
+- [MoonInTheRiver/DiffSinger](https://github.com/MoonInTheRiver/DiffSinger) — DiffSinger: Singing Voice Synthesis via Shallow Diffusion Mechanism (SVS & TTS); AAAI 2022; Official code (Python · trending python #8 2023-01-25 · 2 days)
+- [DigitalPhonetics/IMS-Toucan](https://github.com/DigitalPhonetics/IMS-Toucan) — Controllable and fast Text-to-Speech for over 7000 languages! (Python · trending python #9 2024-06-21 · 2 days)
+- [index-tts/index-tts](https://github.com/index-tts/index-tts) — An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System (Python · trending python #9 2026-08-13 · 2 days)
+- [chaosprint/glicol](https://github.com/chaosprint/glicol) — (Audio) graph-oriented live coding language and music DSP library written in Rust (Rust · trending rust #11 2022-04-11)
+- [MycroftAI/mimic3](https://github.com/MycroftAI/mimic3) — A fast local neural text to speech engine for Mycroft (Python · trending python #11 2022-07-02 · 2 days)
+- [badaix/snapcast](https://github.com/badaix/snapcast) — Synchronous multiroom audio player (C++ · trending cpp #13 2023-08-13 · 3 days)
+- [canopyai/Orpheus-TTS](https://github.com/canopyai/Orpheus-TTS) — Towards Human-Sounding Speech (Python · trending python #15 2025-06-10)
+- [jianchang512/stt](https://github.com/jianchang512/stt) — Voice Recognition to Text Tool / 一个离线运行的本地语音识别转文字服务，输出json、srt字幕带时间戳、纯文字格式 (Python · trending python #15 2024-01-09 · 2 days)
+- [rapidaai/voice-ai](https://github.com/rapidaai/voice-ai) — Rapida is an open-source, end-to-end voice AI orchestration platform for building real-time conversational voice agents with audio streaming, STT, TTS, VAD, multi-channel… (Go · trending go #15 2026-02-26 · 2 days)
+- [huggingface/distil-whisper](https://github.com/huggingface/distil-whisper) — Distilled variant of Whisper for speech recognition. 6x faster, 50% smaller, within 1% word error rate. (Python · trending python #21 2023-12-08 · 3 days)
+- [innovatorved/whisper.api](https://github.com/innovatorved/whisper.api) — This project provides an API with user level access support to transcribe speech to text using a finetuned and processed Whisper ASR model. (Python · trending python #21 2023-08-24)
+- [spotify/pedalboard](https://github.com/spotify/pedalboard) — 🎛 🔊 A Python library for adding effects to audio. (C++ · trending cpp #21 2022-01-01)
+- [kxxt/aspeak](https://github.com/kxxt/aspeak) — This program uses trial auth token of Azure Cognitive Services to do speech synthesis for you. (Python · trending python #23 2022-05-07)
+<!-- repos:end -->
